@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfil Estudiante - Sistema de Eventos</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/PerfilEstudiante.css" />
+</head>
+<body>
+  <!-- Header/Navigation -->
+  <header class="header">
+    <nav class="nav">
+      <div class="nav-brand"><h2>Eventos EMI</h2></div>
+      <div class="nav-search"><input type="text" placeholder="Buscar eventos..." class="search-input"></div>
+      <div class="nav-icons">
+        <a href="calendarioEstudiantes.html" class="nav-icon">CALENDARIO</a>
+        <a href="loginEstudiante.html" class="nav-icon">SALIR</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="profile-container">
+    <!-- Inputs para tabs (CSS-only) -->
+    <input type="radio" name="profile-tab" id="tab-eventos" checked hidden>
+    <input type="radio" name="profile-tab" id="tab-asistidos" hidden>
+    <input type="radio" name="profile-tab" id="tab-guardados" hidden>
+    <input type="radio" name="profile-tab" id="tab-logros" hidden>
+    <!-- Profile Header -->
+    <section class="profile-header">
+      <div class="cover-photo">
+        <img src="assets/uploads/portada-estudiante.jpeg" alt="Cover photo" class="cover-img">
+        <button class="edit-cover-btn">✏️</button>
+      </div>
+
+      <div class="profile-info">
+        <div class="profile-picture">
+          <img src="assets/uploads/avatar-estudiante.jpeg" alt="Foto perfil" class="profile-img">
+          <button class="edit-photo-btn">📷</button>
+        </div>
+
+        <div class="profile-details">
+          <h1 class="profile-name">María Fernandez</h1>
+          <p class="profile-bio">Estudiante de Ingeniería de Sistemas</p>
+          <p class="profile-bio">6to Semestre</p>
+
+          <div class="profile-stats">
+            <div class="stat">
+              <span class="stat-number">12</span>
+              <span class="stat-label">Eventos asistidos</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">5</span>
+              <span class="stat-label">Por asistir</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">3</span>
+              <span class="stat-label">Certificados</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="profile-actions">
+          <button class="btn btn-primary">Editar Perfil</button>
+          <button class="btn btn-secondary">Configuración</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Navigation Tabs -->
+    <section class="profile-tabs">
+      <div class="tabs">
+        <label for="tab-eventos" class="tab" role="tab" aria-controls="eventos">📅 Mis Eventos</label>
+        <label for="tab-asistidos" class="tab" role="tab" aria-controls="asistidos">✅ Asistidos</label>
+        <label for="tab-guardados" class="tab" role="tab" aria-controls="guardados">🔖 Guardados</label>
+        <label for="tab-logros" class="tab" role="tab" aria-controls="logros">🏆 Logros</label>
+      </div>
+    </section>
+
+    <!-- Content Area -->
+    <section class="profile-content">
+
+      <!-- ========== Eventos (TAB) ========== -->
+      <div class="tab-content" id="eventos">
+        <div class="events-feed">
+
+          <!-- Event Card 1 - CTF (Próximo) -->
+          <article class="event-card">
+            <div class="event-header">
+              <img src="assets/images/ctf.jpeg" alt="Event image" class="event-cover">
+              <div class="event-badge">Próximo</div>
+            </div>
+            <div class="event-content">
+              <h3 class="event-title">VII VERSIÓN CTF EMI 2025</h3>
+              <div class="event-meta">
+                <span class="event-date">📅 10 - 11 Oct 2025 - 18:00</span>
+                <span class="event-location">📍 Laboratorios de Computacion - Bloque A</span>
+              </div>
+              <p class="event-description">Sexta version de desafio captura la bandera, donde los estudiantes pondrán a prueba sus habilidades....</p>
+              <div class="event-stats">
+                <span class="attendees">👥 45 asistentes confirmados</span>
+                <span class="capacity">Capacidad: 80 personas</span>
+              </div>
+              <div class="event-actions">
+                <button class="btn btn-confirm" data-event="1">✅ Confirmar Asistencia</button>
+                <button class="btn btn-secondary">🔖 Guardar</button>
+                <button class="btn btn-text">📤 Compartir</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Event Card 2 - ARBORIZACIÓN (En Curso) -->
+          <article class="event-card">
+            <div class="event-header">
+              <img src="assets/images/arborizacion.jpeg" alt="Event image" class="event-cover">
+              <div class="event-badge ongoing">En Curso</div>
+            </div>
+            <div class="event-content">
+              <h3 class="event-title">Campaña de Arborización</h3>
+              <div class="event-meta">
+                <span class="event-date">📅 05 Oct 2025</span>
+                <span class="event-location">📍 Playón Irpavi</span>
+              </div>
+              <p class="event-description">Únete a nosotros en la campaña de arborización para contribuir al cuidado del medio ambiente...</p>
+              <div class="event-status">
+                <div class="status-confirmed">✅ Asistencia confirmada</div>
+                <button class="btn btn-outline">📍 Ver ubicación</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Event Card 3 - DEEPTECH (Finalizado) -->
+          <article class="event-card past-event">
+            <div class="event-header">
+              <img src="assets/images/deeptech.jpeg" alt="Event image" class="event-cover">
+              <div class="event-badge past">Finalizado</div>
+            </div>
+            <div class="event-content">
+              <h3 class="event-title">Congreso Interuniversitario DEEPTECH</h3>
+              <div class="event-meta">
+                <span class="event-date">📅 08 - 09 Sep 2024</span>
+                <span class="event-location">📍 Auditorio EMI, Irpavi</span>
+              </div>
+              <p class="event-description">Inteligencia Artificial, Bioingenieria, Ciencia de materiales y más...</p>
+              <div class="event-completion">
+                <div class="completion-badge">🏆 Asistencia completada</div>
+                <button class="btn btn-text">📄 Descargar certificado</button>
+              </div>
+            </div>
+          </article>
+
+        </div> <!-- /.events-feed -->
+      </div> <!-- /#eventos -->
+
+      <!-- ========== Asistidos (TAB) ========== -->
+      <div class="tab-content" id="asistidos">
+        <div class="events-feed">
+          <article class="event-card">
+            <div class="event-header">
+              <img src="assets/images/deeptech.jpeg" alt="Event image" class="event-cover">
+              <div class="event-badge past">Asistido</div>
+            </div>
+            <div class="event-content">
+              <h3 class="event-title">Congreso Interuniversitario DEEPTECH</h3>
+              <div class="event-meta">
+                <span class="event-date">📅 08 - 09 Sep 2024</span>
+                <span class="event-location">📍 Auditorio EMI, Irpavi</span>
+              </div>
+              <p class="event-description">Asististe a este congreso y obtuviste un certificado.</p>
+              <div class="event-actions">
+                <button class="btn btn-text">📄 Ver certificado</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- ========== Guardados (TAB) ========== -->
+      <div class="tab-content" id="guardados">
+        <div class="events-feed">
+          <article class="event-card">
+            <div class="event-header">
+              <img src="assets/images/ctf.jpeg" alt="Event image" class="event-cover">
+              <div class="event-badge">Guardado</div>
+            </div>
+            <div class="event-content">
+              <h3 class="event-title">VII VERSIÓN CTF EMI 2025</h3>
+              <div class="event-meta"><span class="event-date">📅 10 - 11 Oct 2025</span></div>
+              <p class="event-description">Evento interesante que guardaste para revisar más tarde.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- ========== Logros (TAB) ========== -->
+      <div class="tab-content" id="logros">
+        <div class="section-header">
+          <h2>Logros y Certificados</h2>
+          <p>Tu progreso académico</p>
+        </div>
+        <div style="margin-top:12px; display:flex; gap:12px; flex-wrap:wrap">
+          <div style="background:white; padding:12px; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.06);">
+            <strong>Certificado CTF</strong>
+            <div style="color:var(--muted)">Obtenido: 12 Oct 2025</div>
+          </div>
+          <div style="background:white; padding:12px; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.06);">
+            <strong>Participación DEEPTECH</strong>
+            <div style="color:var(--muted)">Obtenido: 09 Sep 2024</div>
+          </div>
+        </div>
+      </div>
+
+    </section> <!-- /.profile-content -->
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p style="color: #fed600">© 2025 Sistema de Gestión de Eventos Universitarios. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>

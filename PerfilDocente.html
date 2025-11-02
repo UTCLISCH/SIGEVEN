@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfil Docente - Sistema de Eventos</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/PerfilDocente.css" />
+</head>
+<body>
+  <!-- Header/Navigation -->
+  <header class="header">
+    <nav class="nav">
+      <div class="nav-brand"><h2>Eventos EMI</h2></div>
+      <div class="nav-search"><input type="text" placeholder="Buscar eventos..." class="search-input"></div>
+      <div class="nav-icons">
+        <a href="calendarioDocentes.html" class="nav-icon">CALENDARIO</a>
+        <a href="loginDocente.html" class="nav-icon">SALIR</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="profile-container">
+    <!-- Inputs para tabs (CSS-only) -->
+    <input type="radio" name="profile-tab" id="tab-mis-eventos" checked hidden>
+    <input type="radio" name="profile-tab" id="tab-solicitudes" hidden>
+    <input type="radio" name="profile-tab" id="tab-espacios" hidden>
+    <input type="radio" name="profile-tab" id="tab-estadisticas" hidden>
+
+    <!-- Profile Header -->
+    <section class="profile-header">
+      <div class="cover-photo">
+        <img src="assets/uploads/portada-docente.jpeg" alt="Cover photo" class="cover-img">
+        <button class="edit-cover-btn">✏️</button>
+      </div>
+
+      <div class="profile-info">
+        <div class="profile-picture">
+          <img src="assets/uploads/avatar-docente.jpeg" alt="Foto perfil" class="profile-img">
+          <button class="edit-photo-btn">📷</button>
+        </div>
+
+        <div class="profile-details">
+          <h1 class="profile-name">Dr. Carlos Mendoza</h1>
+          <p class="profile-bio">Docente de Ingeniería de Sistemas</p>
+          <p class="profile-bio">Coordinador de Carrera</p>
+
+          <div class="profile-stats">
+            <div class="stat">
+              <span class="stat-number">8</span>
+              <span class="stat-label">Eventos creados</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">3</span>
+              <span class="stat-label">En curso</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">245</span>
+              <span class="stat-label">Total asistentes</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="profile-actions">
+  <a class="btn btn-primary" id="btn-nuevo-evento" href="NuevoEvento.html">➕ Nuevo Evento</a>
+  <a class="btn btn-secondary" href="SolicitarEspacio.html">Solicitar Espacio</a>
+  <button class="btn btn-outline">Editar Perfil</button>
+</div>
+
+      </div>
+    </section>
+
+    <!-- Navigation Tabs -->
+    <section class="profile-tabs">
+      <div class="tabs">
+        <label for="tab-mis-eventos" class="tab" role="tab" aria-controls="mis-eventos">📅 Mis Eventos</label>
+        <label for="tab-solicitudes" class="tab" role="tab" aria-controls="solicitudes">📋 Solicitudes</label>
+        <label for="tab-espacios" class="tab" role="tab" aria-controls="espacios">🏢 Espacios</label>
+        <label for="tab-estadisticas" class="tab" role="tab" aria-controls="estadisticas">📊 Estadísticas</label>
+      </div>
+    </section>
+
+    <!-- Content Area -->
+    <section class="profile-content">
+
+      <!-- ========== Mis Eventos (TAB) ========== -->
+      <div class="tab-content" id="mis-eventos">
+        <div class="section-header">
+          <h2>Eventos Creados</h2>
+          <p>Gestiona tus actividades y eventos</p>
+        </div>
+
+        <div class="events-feed">
+          <!-- Evento Creado 1 -->
+          <article class="event-card">
+            <div class="event-header">
+              <img src="assets/images/ctf.jpeg" alt="Event image" class="event-cover">
+              <div class="event-badge ongoing">En Curso</div>
+            </div>
+            <div class="event-content">
+              <div class="event-admin-header">
+                <h3 class="event-title">VII VERSIÓN CTF EMI 2025</h3>
+                <div class="event-actions-admin">
+                  <button class="btn btn-sm btn-edit">✏️ Editar</button>
+                  <button class="btn btn-sm btn-manage">👥 Gestionar</button>
+                  <button class="btn btn-sm btn-danger">🗑️ Eliminar</button>
+                </div>
+              </div>
+              <div class="event-meta">
+                <span class="event-date">📅 10 - 11 Oct 2025 - 18:00</span>
+                <span class="event-location">📍 Laboratorios de Computación - Bloque A</span>
+                <span class="event-status">Estado: <strong>Aprobado</strong></span>
+              </div>
+              <p class="event-description">Sexta versión de desafío captura la bandera para estudiantes de sistemas.</p>
+              <div class="event-stats-admin">
+                <div class="stat-admin">
+                  <span class="stat-number">45/80</span>
+                  <span class="stat-label">Inscritos</span>
+                </div>
+                <div class="stat-admin">
+                  <span class="stat-number">85%</span>
+                  <span class="stat-label">Ocupación</span>
+                </div>
+                <div class="stat-admin">
+                  <span class="stat-number">12</span>
+                  <span class="stat-label">En lista de espera</span>
+                </div>
+              </div>
+              <div class="event-actions">
+                <button class="btn btn-primary">Ver Inscritos</button>
+                <button class="btn btn-outline">Generar Reporte</button>
+                <button class="btn btn-text">📤 Compartir</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Evento Creado 2 -->
+          <article class="event-card">
+            <div class="event-header">
+              <img src="assets/images/arborizacion.jpeg" alt="Event image" class="event-cover">
+              <div class="event-badge">Próximo</div>
+            </div>
+            <div class="event-content">
+              <div class="event-admin-header">
+                <h3 class="event-title">Campaña de Arborización</h3>
+                <div class="event-actions-admin">
+                  <button class="btn btn-sm btn-edit">✏️ Editar</button>
+                  <button class="btn btn-sm btn-manage">👥 Gestionar</button>
+                </div>
+              </div>
+              <div class="event-meta">
+                <span class="event-date">📅 15 Nov 2025 - 08:00</span>
+                <span class="event-location">📍 Playón Irpavi</span>
+                <span class="event-status">Estado: <strong>Pendiente de aprobación</strong></span>
+              </div>
+              <p class="event-description">Actividad de responsabilidad social universitaria.</p>
+              <div class="event-stats-admin">
+                <div class="stat-admin">
+                  <span class="stat-number">28/50</span>
+                  <span class="stat-label">Inscritos</span>
+                </div>
+                <div class="stat-admin">
+                  <span class="stat-number">56%</span>
+                  <span class="stat-label">Ocupación</span>
+                </div>
+              </div>
+              <div class="event-actions">
+                <button class="btn btn-outline">Contactar Administración</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Evento Creado 3 (Finalizado) -->
+          <article class="event-card past-event">
+            <div class="event-header">
+              <img src="assets/images/deeptech.jpeg" alt="Event image" class="event-cover">
+              <div class="event-badge past">Finalizado</div>
+            </div>
+            <div class="event-content">
+              <div class="event-admin-header">
+                <h3 class="event-title">Congreso Interuniversitario DEEPTECH</h3>
+                <div class="event-actions-admin">
+                  <button class="btn btn-sm btn-outline">📊 Estadísticas</button>
+                  <button class="btn btn-sm btn-primary">📄 Certificados</button>
+                </div>
+              </div>
+              <div class="event-meta">
+                <span class="event-date">📅 08 - 09 Sep 2024</span>
+                <span class="event-location">📍 Auditorio EMI, Irpavi</span>
+                <span class="event-status">Estado: <strong>Completado</strong></span>
+              </div>
+              <p class="event-description">Congreso de tecnología e innovación para estudiantes.</p>
+              <div class="event-stats-admin">
+                <div class="stat-admin">
+                  <span class="stat-number">156</span>
+                  <span class="stat-label">Asistentes totales</span>
+                </div>
+                <div class="stat-admin">
+                  <span class="stat-number">92%</span>
+                  <span class="stat-label">Satisfacción</span>
+                </div>
+              </div>
+              <div class="event-actions">
+                <button class="btn btn-primary">Generar Reporte Final</button>
+                <button class="btn btn-outline">Descargar Lista de Asistencia</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- ========== Solicitudes (TAB) ========== -->
+      <div class="tab-content" id="solicitudes">
+        <div class="section-header">
+          <h2>Solicitudes de Espacios</h2>
+          <p>Gestiona tus reservas de espacios universitarios</p>
+        </div>
+
+        <div class="requests-grid">
+          <!-- Solicitud Activa -->
+          <div class="request-card approved">
+            <div class="request-header">
+              <h3>Sala de Conferencias - Bloque B</h3>
+              <span class="request-badge approved">Aprobado</span>
+            </div>
+            <div class="request-details">
+              <p><strong>Fecha:</strong> 20 Oct 2025</p>
+              <p><strong>Horario:</strong> 14:00 - 17:00</p>
+              <p><strong>Actividad:</strong> Reunión de coordinación</p>
+              <p><strong>Capacidad:</strong> 30 personas</p>
+            </div>
+            <div class="request-actions">
+              <button class="btn btn-sm btn-outline">Modificar</button>
+              <button class="btn btn-sm btn-danger">Cancelar</button>
+            </div>
+          </div>
+
+          <!-- Solicitud Pendiente -->
+          <div class="request-card pending">
+            <div class="request-header">
+              <h3>Laboratorio de Computación A-201</h3>
+              <span class="request-badge pending">Pendiente</span>
+            </div>
+            <div class="request-details">
+              <p><strong>Fecha:</strong> 25 Oct 2025</p>
+              <p><strong>Horario:</strong> 08:00 - 12:00</p>
+              <p><strong>Actividad:</strong> Taller de programación</p>
+              <p><strong>Capacidad:</strong> 25 computadoras</p>
+            </div>
+            <div class="request-actions">
+              <button class="btn btn-sm btn-outline">Editar</button>
+              <button class="btn btn-sm btn-danger">Cancelar</button>
+            </div>
+          </div>
+
+          <!-- Nueva Solicitud -->
+          <div class="request-card new">
+            <div class="request-header">
+              <h3>Nueva Solicitud de Espacio</h3>
+              <span class="request-badge new">Nuevo</span>
+            </div>
+            <div class="request-details">
+              <p>Solicita un espacio para tu próximo evento o actividad</p>
+            </div>
+            <div class="request-actions">
+              <button class="btn btn-primary">➕ Nueva Solicitud</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ========== Espacios (TAB) ========== -->
+      <div class="tab-content" id="espacios">
+        <div class="section-header">
+          <h2>Espacios Disponibles</h2>
+          <p>Consulta la disponibilidad de espacios universitarios</p>
+        </div>
+
+        <div class="spaces-grid">
+          <div class="space-card">
+            <h3>Auditorio Principal</h3>
+            <p>Capacidad: 200 personas</p>
+            <p>Equipamiento: Proyector, Sonido, Aire acondicionado</p>
+            <div class="space-availability">
+              <span class="availability-badge available">Disponible</span>
+            </div>
+            <button class="btn btn-outline btn-block">Consultar Horarios</button>
+          </div>
+
+          <div class="space-card">
+            <h3>Salón de Honor</h3>
+            <p>Capacidad: 100 personas</p>
+            <p>Equipamiento: Proyector, Sonido, Podio</p>
+            <div class="space-availability">
+              <span class="availability-badge available">Disponible</span>
+            </div>
+            <button class="btn btn-outline btn-block">Consultar Horarios</button>
+          </div>
+
+          <div class="space-card">
+            <h3>Cancha de Césped Sintético</h3>
+            <p>Capacidad: 22 personas (fútbol)</p>
+            <p>Equipamiento: Iluminación, Bancas</p>
+            <div class="space-availability">
+              <span class="availability-badge limited">Ocupado Parcialmente</span>
+            </div>
+            <button class="btn btn-outline btn-block">Consultar Horarios</button>
+          </div>
+
+          <div class="space-card">
+            <h3>Parrillero</h3>
+            <p>Capacidad: 40 personas</p>
+            <p>Equipamiento: Parrillas, Mesas, Sillas</p>
+            <div class="space-availability">
+              <span class="availability-badge available">Disponible</span>
+            </div>
+            <button class="btn btn-outline btn-block">Consultar Horarios</button>
+          </div>
+
+          <div class="space-card">
+            <h3>Laboratorio de Computación A-201</h3>
+            <p>Capacidad: 25 computadoras</p>
+            <p>Equipamiento: PCs, Proyector, Red</p>
+            <div class="space-availability">
+              <span class="availability-badge limited">Ocupado Parcialmente</span>
+            </div>
+            <button class="btn btn-outline btn-block">Consultar Horarios</button>
+          </div>
+
+          <div class="space-card">
+            <h3>Laboratorio de Física</h3>
+            <p>Capacidad: 30 personas</p>
+            <p>Equipamiento: Mesas de laboratorio, Equipos de medición</p>
+            <div class="space-availability">
+              <span class="availability-badge available">Disponible</span>
+            </div>
+            <button class="btn btn-outline btn-block">Consultar Horarios</button>
+          </div>
+
+          <div class="space-card">
+            <h3>Laboratorio de Robótica</h3>
+            <p>Capacidad: 20 personas</p>
+            <p>Equipamiento: Kits de robótica, PCs, Herramientas</p>
+            <div class="space-availability">
+              <span class="availability-badge available">Disponible</span>
+            </div>
+            <button class="btn btn-outline btn-block">Consultar Horarios</button>
+          </div>
+
+          <div class="space-card">
+            <h3>Laboratorio de Redes</h3>
+            <p>Capacidad: 20 personas</p>
+            <p>Equipamiento: Switches, Routers, PCs</p>
+            <div class="space-availability">
+              <span class="availability-badge available">Disponible</span>
+            </div>
+            <button class="btn btn-outline btn-block">Consultar Horarios</button>
+          </div>
+
+          <div class="space-card">
+            <h3>Aulas Universitarias</h3>
+            <p>Capacidad: 30-60 personas (según aula)</p>
+            <p>Equipamiento: Pizarras, Proyector, Sillas</p>
+            <div class="space-availability">
+              <span class="availability-badge available">Disponible</span>
+            </div>
+            <button class="btn btn-outline btn-block">Consultar Horarios</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ========== Estadísticas (TAB) ========== -->
+      <div class="tab-content" id="estadisticas">
+        <div class="section-header">
+          <h2>Estadísticas de Eventos</h2>
+          <p>Métricas y análisis de tus actividades</p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <h3>Total de Participantes</h3>
+            <div class="stat-number large">245</div>
+            <p>Estudiantes en todos tus eventos</p>
+          </div>
+
+          <div class="stat-card">
+            <h3>Índice de Ocupación</h3>
+            <div class="stat-number large">78%</div>
+            <p>Promedio de asistencia</p>
+          </div>
+
+          <div class="stat-card">
+            <h3>Eventos Realizados</h3>
+            <div class="stat-number large">8</div>
+            <p>Actividades completadas</p>
+          </div>
+
+          <div class="stat-card">
+            <h3>Satisfacción</h3>
+            <div class="stat-number large">4.5/5</div>
+            <p>Calificación promedio</p>
+          </div>
+        </div>
+
+        <div class="charts-section">
+          <h3>Asistencia por Evento</h3>
+          <div class="chart-placeholder" style="background:transparent; border:none; padding:0;">
+            <div class="bar-chart" style="display:flex; align-items:flex-end; gap:18px; height:220px; padding:24px 0 8px 0;">
+              <div style="display:flex; flex-direction:column; align-items:center; flex:1;">
+                <div style="height: 52px; width:38px; background:#166534; border-radius:8px 8px 0 0; margin-bottom:6px; display:flex; align-items:flex-end; justify-content:center; color:white; font-size:0.95rem; font-weight:700;">52</div>
+                <span style="font-size:0.85rem; color:#374151; margin-top:4px;">CTF EMI</span>
+              </div>
+              <div style="display:flex; flex-direction:column; align-items:center; flex:1;">
+                <div style="height: 42px; width:38px; background:#2563eb; border-radius:8px 8px 0 0; margin-bottom:6px; display:flex; align-items:flex-end; justify-content:center; color:white; font-size:0.95rem; font-weight:700;">42</div>
+                <span style="font-size:0.85rem; color:#374151; margin-top:4px;">Arborización</span>
+              </div>
+              <div style="display:flex; flex-direction:column; align-items:center; flex:1;">
+                <div style="height: 156px; width:38px; background:#eab308; border-radius:8px 8px 0 0; margin-bottom:6px; display:flex; align-items:flex-end; justify-content:center; color:#333; font-size:0.95rem; font-weight:700;">156</div>
+                <span style="font-size:0.85rem; color:#374151; margin-top:4px;">DEEPTECH</span>
+              </div>
+              <div style="display:flex; flex-direction:column; align-items:center; flex:1;">
+                <div style="height: 70px; width:38px; background:#ef4444; border-radius:8px 8px 0 0; margin-bottom:6px; display:flex; align-items:flex-end; justify-content:center; color:white; font-size:0.95rem; font-weight:700;">70</div>
+                <span style="font-size:0.85rem; color:#374151; margin-top:4px;">Taller Redes</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section> <!-- /.profile-content -->
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p style="color: #fed600">© 2025 Sistema de Gestión de Eventos Universitarios. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
